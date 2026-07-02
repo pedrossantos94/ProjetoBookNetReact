@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom';
 
 function Navbar() {
- // Função auxiliar para evitar repetição de código nas classes
+
   const baseLinkStyle = "flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium transition-colors no-underline";
   const activeStyle = "bg-indigo-800 text-white";
   const inactiveStyle = "text-indigo-100 hover:bg-indigo-600 hover:text-white";
@@ -24,7 +24,7 @@ function Navbar() {
             
             <NavLink 
               to="/home" 
-              end /* O 'end' garante que o estilo ativo só seja aplicado na rota exata '/' */
+              end 
               className={({ isActive }) => `${baseLinkStyle} ${isActive ? activeStyle : inactiveStyle}`}
             >
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
